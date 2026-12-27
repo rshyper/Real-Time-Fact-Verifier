@@ -1,0 +1,80 @@
+# Dual light/dark theme modeled after Streamlit's BI dashboard theme.
+# Uses Geist + Geist Mono fonts, subtle elevation/borders, compact padding,
+# and accessible contrast across both light and dark modes.
+
+[theme]
+font = "'Geist':https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap"
+headingFont = "'Geist':https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap"
+codeFont = "'Geist Mono':https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&display=swap"
+baseFontSize = 14
+baseFontWeight = 400
+codeFontSize = "13px"
+headingFontSizes = ["30px", "21px", "17px", "15px", "14px", "12px"]
+headingFontWeights = [650, 600, 600, 600, 500, 500]
+metricValueFontSize = "1.75rem"
+metricValueFontWeight = 650
+baseRadius = "0.75rem"
+buttonRadius = "0.55rem"
+showWidgetBorder = true
+showSidebarBorder = true
+linkUnderline = false
+paddingTop = "1.25rem"
+paddingBottom = "3rem"
+
+[theme.sidebar]
+paddingTop = "1rem"
+paddingBottom = "1.5rem"
+
+[theme.light]
+primaryColor = "#4F46E5"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F5F8"
+codeBackgroundColor = "#F4F5F8"
+textColor = "#111827"
+linkColor = "#4338CA"
+borderColor = "#E5E7EB"
+codeTextColor = "#374151"
+blueColor = "#2563EB"
+greenColor = "#16A34A"
+yellowColor = "#CA8A04"
+orangeColor = "#EA580C"
+redColor = "#DC2626"
+violetColor = "#7C3AED"
+grayColor = "#6B7280"
+chartCategoricalColors = ["#16A34A", "#DC2626", "#EA580C", "#2563EB", "#7C3AED", "#6B7280"]
+
+[theme.dark]
+primaryColor = "#6366F1"
+backgroundColor = "#0B0D12"
+secondaryBackgroundColor = "#151821"
+codeBackgroundColor = "#151821"
+textColor = "#F3F4F6"
+linkColor = "#A5B4FC"
+borderColor = "#252936"
+codeTextColor = "#D1D5DB"
+blueColor = "#60A5FA"
+greenColor = "#34D399"
+yellowColor = "#FACC15"
+orangeColor = "#FB923C"
+redColor = "#F87171"
+violetColor = "#A78BFA"
+grayColor = "#9CA3AF"
+chartCategoricalColors = ["#34D399", "#F87171", "#FB923C", "#60A5FA", "#A78BFA", "#9CA3AF"]
+
+[theme.light.sidebar]
+backgroundColor = "#F9FAFB"
+secondaryBackgroundColor = "#EEF0F4"
+codeBackgroundColor = "#EEF0F4"
+textColor = "#111827"
+borderColor = "#E5E7EB"
+primaryColor = "#4F46E5"
+linkColor = "#4338CA"
+
+[theme.dark.sidebar]
+backgroundColor = "#0E1117"
+secondaryBackgroundColor = "#171B24"
+codeBackgroundColor = "#171B24"
+textColor = "#F3F4F6"
+borderColor = "#252936"
+primaryColor = "#6366F1"
+linkColor = "#A5B4FC"

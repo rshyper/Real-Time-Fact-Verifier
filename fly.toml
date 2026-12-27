@@ -1,0 +1,27 @@
+# Fly.io configuration for the FastAPI verification backend.
+# Replace `app` with your unique Fly app name before running `fly deploy`.
+app = "real-time-fact-verifier-backend"
+primary_region = "sin"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[env]
+  NEWS_PROVIDER = "gnews"
+  CACHE_TTL_HOURS = "6"
+  CORS_ORIGINS = "*"
+
+[http_service]
+  internal_port = 8000
+  force_https = true
+  auto_stop_machines = "stop"
+  auto_start_machines = true
+  min_machines_running = 0
+  processes = ["app"]
+
+[[http_service.checks]]
+  interval = "30s"
+  timeout = "5s"
+  grace_period = "10s"
+  method = "GET"
+  path = "/health"

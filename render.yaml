@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: real-time-fact-verifier-backend
+    runtime: python
+    plan: free
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: uvicorn backend.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.13.5"
+      - key: GOOGLE_FACTCHECK_API_KEY
+        sync: false
+      - key: NEWS_PROVIDER
+        value: gnews
+      - key: GNEWS_API_KEY
+        sync: false
+      - key: NEWSDATA_API_KEY
+        sync: false
+      - key: CACHE_TTL_HOURS
+        value: "6"
+      - key: CORS_ORIGINS
+        value: "*"
